@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Healthcare Improvement in Rural Areas",
+    "description": "Funding healthcare programs and medical outreach for underserved rural communities."
+  },
+  {
+    "id": 2,
+    "title": "Education Access Initiative",
+    "description": "Supporting educational resources and teacher training in developing countries."
+  },
+  {
+    "id": 3,
+    "title": "Clean Water Program",
+    "description": "Building water infrastructure and sanitation systems for communities lacking safe water."
+  }
+]
